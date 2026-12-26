@@ -357,7 +357,7 @@ An Android application demonstrating asynchronous API integration and structured
 | :--- | :--- |
 | Smart India Hackathon 2025 | National-level Grand Finalist |
 | Research Paper | Accepted for presentation at PEIS 2026 |
-| Problem Solving | 150+ DSA problems solved on LeetCode |
+| Problem Solving | 250+ DSA problems solved on LeetCode |
 | IBM SkillsBuild | Completed CSRBOX Virtual Internship |
 | Academic Qualification | B.Tech in Information Technology |
 
